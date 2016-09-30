@@ -13,4 +13,4 @@
     * Items
     * rules
     * sitemap
-https://github.com/jsitera/home-infrastructure/tree/master/esp8266/actor-rgbLED-ws2812
+* https://github.com/jsitera/home-infrastructure/tree/master/esp8266/actor-rgbLED-ws2812
