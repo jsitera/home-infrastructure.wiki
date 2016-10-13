@@ -9,3 +9,4 @@ OpenHAB info / links and notes about OpenHAB [here](https://github.com/jsitera/h
 # Misc
 ## Interesting products as actors/sensors
 * https://github.com/Protoneer/WifiPixels
+* [LYT8266 LED bulb](https://authometion.com/shop/en/home/13-lyt8266.html)
