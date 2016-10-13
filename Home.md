@@ -5,3 +5,7 @@ OpenHAB info / links and notes about OpenHAB [here](https://github.com/jsitera/h
 # Overall architecture
 * TCP/IP based communication (Ethernet or Wifi), not [LPWAN](https://en.wikipedia.org/wiki/LPWAN). Typical actor/sensor needs to send/receive frequent messages.
 * Heterogeneous environment - designed to make various components (actors/sensors/consumer electronics) to work together.
+
+# Misc
+## Interesting products as actors/sensors
+* https://github.com/Protoneer/WifiPixels
