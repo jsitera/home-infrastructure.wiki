@@ -10,6 +10,10 @@ OpenHAB info / links and notes about OpenHAB [here](https://github.com/jsitera/h
 * OpenHAB server as an integration point (controller) (https://github.com/openhab/openhab/wiki/Ubuntu-on-x64)
 * MQTT messaging for communication
 
+# Functions
+## Ideas for future work
+* Home bell (when bell button is pressed, send SMS/Email with a picture from generic IP camera and ring on some actors in the house); can be triggered by PIR or other sensor
+
 # Misc
 ## Interesting products as actors/sensors
 * https://github.com/Protoneer/WifiPixels
