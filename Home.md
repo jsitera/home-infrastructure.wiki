@@ -5,6 +5,7 @@ OpenHAB info / links and notes about OpenHAB [here](https://github.com/jsitera/h
 # Overall concepts
 * TCP/IP based communication (Ethernet or Wifi), not [LPWAN](https://en.wikipedia.org/wiki/LPWAN). Typical actor/sensor needs to send/receive frequent messages.
 * Heterogeneous environment - designed to make various components (actors/sensors/consumer electronics) to work together.
+
 # Architecture and components
 * OpenHAB server as an integration point (controller) (https://github.com/openhab/openhab/wiki/Ubuntu-on-x64)
 * MQTT messaging for communication
