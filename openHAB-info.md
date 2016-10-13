@@ -1,0 +1,1 @@
+[2014/11 - OpenHAB intro prezentation](https://bob.igo.name/wp-content/uploads/2014/11/openHAB.pdf)
