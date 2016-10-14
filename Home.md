@@ -13,6 +13,7 @@ OpenHAB info / links and notes about OpenHAB [here](https://github.com/jsitera/h
 # Functions
 ## Ideas for future work
 * Home bell (when bell button is pressed, send SMS/Email with a picture from generic IP camera and ring on some actors in the house); can be triggered by PIR or other sensor
+* IR remote - sensor receives IR remote events and sends it to the OpenHAB via MQTT
 
 # Misc
 ## Interesting products as actors/sensors
