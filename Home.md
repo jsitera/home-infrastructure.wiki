@@ -19,5 +19,6 @@ OpenHAB info / links and notes about OpenHAB [here](https://github.com/jsitera/h
 ## Interesting products as actors/sensors
 * https://github.com/Protoneer/WifiPixels
 * [LYT8266 LED bulb](https://authometion.com/shop/en/home/13-lyt8266.html)
+
 ## Other actors - resources
 * https://arijaycomet.com/2015/10/21/tested-an-epic-comparison-of-smart-light-bulbs-philips-hue-versus-belkin-wemo-versus-lifx-versus-ge-link-versus-tcp-connected-versus-misfit-bolt/
